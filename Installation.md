@@ -44,19 +44,19 @@ To Know more about ROCM  refer https://github.com/RadeonOpenCompute/ROCm/blob/ma
 
 ### a. Install using Prebuilt debian ###
 
-    ``wget https://github.com/ROCmSoftwarePlatform/hcBLAS/blob/master/pre-builds/hcblas-master-37ebd24-Linux.deb``
+  ``wget https://github.com/ROCmSoftwarePlatform/hcBLAS/blob/master/pre-builds/hcblas-master-37ebd24-Linux.deb``
         
-    ``sudo dpkg -i hcblas-master-37ebd24-Linux.deb``
+  ``sudo dpkg -i hcblas-master-37ebd24-Linux.deb``
 
 ### b. Build debian from source ###
     
-    ``git clone https://github.com/ROCmSoftwarePlatform/hcBLAS.git && cd hcBLAS``
+  ``git clone https://github.com/ROCmSoftwarePlatform/hcBLAS.git && cd hcBLAS``
         
-    ``chmod +x build.sh && ./build.sh``
+  ``chmod +x build.sh && ./build.sh``
         
-    build.sh execution builds the library and generates a debian under build directory.
+build.sh execution builds the library and generates a debian under build directory.
 
 ### c. Install CPU based CBLAS library ###
 
-    ``sudo apt-get install libblas-dev``
+  ``sudo apt-get install libblas-dev``
       
