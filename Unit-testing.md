@@ -2,13 +2,13 @@
 
 ### a) Automated testing: ###
 
-  ``cd ~/hcblas/``
+  ``cd ~/hcBLAS/``
  
   ``./build.sh --test=on``
 
 ### b) Manual testing: ###
 
-  ``cd ~/hcblas/build/test/src/bin/``
+  ``cd ~/hcBLAS/build/test/src/bin/``
 
 choose the appropriate named binary
 
