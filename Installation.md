@@ -1,8 +1,8 @@
 ## Installation steps ##
 
 The following are the steps to use the library
-      * ROCM 1.5 Kernel, Driver and Compiler Installation (if not done until now)
-      * Library installation.
+  * ROCM 1.5 Kernel, Driver and Compiler Installation (if not done until now)
+  * Library installation.
 
 ## ROCM 1.5 Installation ##
 
